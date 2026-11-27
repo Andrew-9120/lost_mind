@@ -1,0 +1,17 @@
+# Dependências e ambiente
+vendor/
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Uploads, cache e logs locais
+storage/uploads/*
+!storage/uploads/.gitkeep
+*.log
+
+# Arquivos compactados e temporários
+*.zip
+*.tar.gz
+.DS_Store
+Thumbs.db
